@@ -1,77 +1,109 @@
 <h1 align="center">Hi 👋, I'm Konduru Harshitha</h1>
 
 <h3 align="center">
-Software Developer | Machine Learning Enthusiast | CSE Student
+Software Developer | Machine Learning Enthusiast
 </h3>
 
 <p align="center">
+🎓 2026 CSE Graduate • 📚 Currently Upskilling at NxtWave
+</p>
+
+<p align="center">
 <a href="https://harshitha-portfolio-eta.vercel.app/">Portfolio</a> •
-<a href="mailto:konduruharshitha@gmail.com">Email</a>
+<a href="https://www.linkedin.com/in/konduru-harshitha-147363376/">LinkedIn</a>
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 Final Year CSE Student
-- 💻 Interested in Software Development and Machine Learning
-- 🌱 Currently learning Full Stack Development
-- 🚀 Building real-world projects using Python, React and Machine Learning
-- 📍 Andhra Pradesh, India
-- 🎯 Looking for Software Developer opportunities
+- 🎓 B.Tech Graduate in Computer Science & Engineering (2026)
+- 📚 Currently upskilling in Full Stack Development at NxtWave
+- 💡 Passionate about Software Development, Machine Learning, and AI
+- 🚀 Experienced in building web applications and machine learning solutions
+- 🌱 Continuously improving problem-solving and development skills
+- 🎯 Actively seeking Software Developer opportunities
 
 ---
 
 ## 🛠 Tech Stack
 
 ### Languages
-![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
-![SQL](https://img.shields.io/badge/SQL-blue?style=for-the-badge)
+- Python
+- JavaScript
+- SQL
+- HTML5
+- CSS3
 
 ### Frontend
-![HTML](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react)
+- React.js
+- Tailwind CSS
+- Bootstrap
+
+### Backend
+- Python
+- Flask
+
+### Database
+- MySQL
 
 ### Tools
-![Git](https://img.shields.io/badge/Git-orange?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
-![VS Code](https://img.shields.io/badge/VSCode-blue?style=for-the-badge&logo=visual-studio-code)
+- Git
+- GitHub
+- VS Code
+- Postman
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔹 CivicFix
-Complaint Management System built with React and Python backend.
-- Complaint Tracking
-- Authentication
-- Complaint Workflow Management
+### 1️⃣ Machine Learning in Hospitality — Interpretable Forecasting of Booking Cancellations
 
-### 🔹 AI Text-to-Image Generator
-Generate images from text prompts using AI models.
+Developed a machine learning solution to predict hotel booking cancellations using interpretable forecasting techniques. The project helps hospitality businesses improve planning, reduce revenue loss, and make data-driven decisions.
 
-### 🔹 ML Hospitality Forecasting
-Machine Learning model for forecasting hospitality business metrics.
+**Tech Stack:** Python, Machine Learning, Data Analysis
 
 ---
 
+### 2️⃣ CivicFix
 
+A complaint management platform designed to streamline civic issue reporting and tracking. Users can register complaints, monitor status updates, and improve communication between citizens and authorities.
+
+**Tech Stack:** React, Python, Database Management
+
+---
+
+### 3️⃣ Imagify
+
+An AI-powered Text-to-Image Generator that transforms user prompts into generated images using artificial intelligence techniques.
+
+**Tech Stack:** Python, AI, Machine Learning
+
+---
+
+## 🌐 Portfolio
+
+🔗 https://harshitha-portfolio-eta.vercel.app/
+
+---
+
+## 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Konduruharshitha153&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Konduruharshitha153&layout=compact&theme=tokyonight)
 
 ---
 
 ## 🤝 Connect With Me
 
+💼 LinkedIn:
+https://www.linkedin.com/in/konduru-harshitha-147363376/
+
 🌐 Portfolio:
 https://harshitha-portfolio-eta.vercel.app/
 
-📧 Email:
-your-email@example.com
-
-💼 LinkedIn:
-Add your LinkedIn profile link here
-
 ---
 
-⭐ Always learning and building meaningful software solutions.
+⭐ Always learning, building, and exploring new technologies.
+
