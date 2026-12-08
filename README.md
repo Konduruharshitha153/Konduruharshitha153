@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Konduru Harshitha</h1>
 
 <h3 align="center">
-Software Developer | Machine Learning Enthusiast
+Frontend Developer | Software Developer | Machine Learning Enthusiast
 </h3>
 
 <p align="center">
@@ -38,7 +38,6 @@ Software Developer | Machine Learning Enthusiast
 ### Frontend
 - React.js
 - Tailwind CSS
-- Bootstrap
 
 ### Backend
 - Python
@@ -51,7 +50,6 @@ Software Developer | Machine Learning Enthusiast
 - Git
 - GitHub
 - VS Code
-- Postman
 
 ---
 
