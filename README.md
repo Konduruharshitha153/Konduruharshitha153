@@ -87,10 +87,13 @@ An AI-powered Text-to-Image Generator that transforms user prompts into generate
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Konduruharshitha153&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Konduruharshitha153&show_icons=true&theme=tokyonight" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Konduruharshitha153&layout=compact&theme=tokyonight)
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Konduruharshitha153&layout=compact&theme=tokyonight" />
+</p>
 ---
 
 ## 🤝 Connect With Me
