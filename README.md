@@ -55,16 +55,9 @@ Generate images from text prompts using AI models.
 ### 🔹 ML Hospitality Forecasting
 Machine Learning model for forecasting hospitality business metrics.
 
-### 🔹 Wanderlux
-Responsive travel and tourism website built using HTML and CSS.
-
 ---
 
-## 📈 GitHub Stats
 
-![Harshitha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Konduruharshitha153&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Konduruharshitha153&layout=compact&theme=tokyonight)
 
 ---
 
